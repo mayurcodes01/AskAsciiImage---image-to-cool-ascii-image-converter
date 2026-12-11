@@ -1,1 +1,0 @@
-# AskAsciiImage---image-to-cool-ascii-image-converter
