@@ -1,6 +1,6 @@
 # AskAsciiImage : Liquid Glass Edition
 
-Turn any photo into text art. Pick a style, type your own characters, add motion, and export as PNG, a high-quality animated GIF, or an MP4 video — all on your Android phone, fully offline.
+Turn any photo into text art. Pick a style, type your own characters, add motion, and export as PNG, a high-quality animated GIF, or an MP4 video - all on your Android phone, fully offline.
 
 **Version 3.0 · Made by [mayurcodes01](https://github.com/mayurcodes01)**
 
